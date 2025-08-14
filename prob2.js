@@ -39,11 +39,11 @@
 
 
 
-
+// Problem-02 : Clean & Capitalize Characters
 
 
 function  onlyCharacter(str) {
-          
+      
     if (typeof str !== "string") {
     
         return "Invalid";
@@ -54,6 +54,21 @@ function  onlyCharacter(str) {
   }
            
 }
-console.log (onlyCharacter ("1234"))
+// console.log (onlyCharacter ("1234"))
 
-console.log(onlyCharacter(   true))
+   console.log(onlyCharacter(true))
+
+// function onlyCharacter(str) {
+//     if (typeof str !== "string") return "Invalid";
+
+//     let result = "";
+//     for (let char of str) {
+//         if ((char >= "a" && char <= "z") || (char >= "A" && char <= "Z")) {
+//             result += char.toUpperCase();
+//         }
+//     }
+//     return result;
+// }
+    //  console.log (onlyCharacter ("1234"))
+
+    // console.log(onlyCharacter (" i love bang ladeSh "))

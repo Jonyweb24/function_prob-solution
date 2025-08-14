@@ -33,6 +33,7 @@
 // "Gorib tai ticket katinai"
 // Invalid
 
+// Problem-01 : Train TT's Fine Calculator 
 function totalFine(fare) {
 //   let fare = 0;
   if (typeof fare !== "number" || fare <= 0) {
@@ -40,9 +41,10 @@ function totalFine(fare) {
     // totalFine= (fare * 20 / 100 ) + 30;
     return "Invalid";
   } else {
-     totalFine = fare
-     fare+= (fare * 0.2) + 30;
+    
+    //  fare+= (fare * 0.2) + 30;
+     fare = fare + (fare * 0.2) + 30;
      return  fare;
   }
 }
-console.log(totalFine( "gorib tae tket kinbona"))
+console.log(totalFine(200))

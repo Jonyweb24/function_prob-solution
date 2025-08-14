@@ -1,60 +1,76 @@
+// Problem-04: Same Same But Different  
+// Function Name Must be isSame()
+// তোমার কাজ হচ্ছে একটি ফাংশন তৈরি করা যার নাম হবে isSame()। এই ফাংশনটি দুটি অ্যারে ইনপুট হিসেবে নেবে, তারপর চেক করবে — এই দুইটি অ্যারে Same কিনা  যদি ২ টা  Array সেইম হয় তাহলে ফাংশন টি return করবে true ।  আর না হলে return করবে false ।
+// ২ টা Array Same হবার শর্ত -
+// 🚩Array ২ টির length সমান হতে হবে।
+// 🚩Array ২ টির  প্রতিটি index এর value exactly  same হতে হবে।
 
-Problem-04: Same Same But Different  😕 
-⚠️ Function Name Must be isSame()
-তোমার কাজ হচ্ছে একটি ফাংশন তৈরি করা যার নাম হবে isSame()। এই ফাংশনটি দুটি অ্যারে ইনপুট হিসেবে নেবে, তারপর চেক করবে — এই দুইটি অ্যারে Same কিনা  যদি ২ টা  Array সেইম হয় তাহলে ফাংশন টি return করবে true ।  আর না হলে return করবে false ।
-২ টা Array Same হবার শর্ত - 
-🚩Array ২ টির length সমান হতে হবে।
-🚩Array ২ টির  প্রতিটি index এর value exactly  same হতে হবে।
+// 📥 Input:
+// ফাংশন টি দুইটি  Array ইনপুট হিসেবে নেবে।
+// Array এর ভেতর যেকোন ধরনের primitive type data  থাকতে পারে।
 
+// 🚀 Output:
+// Function টি একটা boolean value return করবে।
+// যদি দুইটি অ্যারে সেইম হয়  তাহলে ফাংশন return করবে true ।  আর  অন্যথায়  return করবে  false
 
-📥 Input:
-ফাংশন টি দুইটি  Array ইনপুট হিসেবে নেবে। 
-Array এর ভেতর যেকোন ধরনের primitive type data  থাকতে পারে। 
+// Note: তোমাকে অবশ্যই output টা রিটার্ন করতে হবে।  console.log করলে কোন মার্ক পাবেনা
 
+// 🚩Challenge:
+// যদি ইনপুট দুটি Array না হয়, তাহলে ফাংশন return করবে:"Invalid"
 
+// SAMPLE INPUT
+// SAMPLE OUTPUT (boolean/string)
+// [1, 2, 3] , [1 , 2 , 3]
+// true
+// [34 , 5 ,7 ,9 ], [ 34 , 5 , 7 ]
+// false
+// [1, undefined , 3] , [1,null ,3]
+// false
+// [1 , 4 , 5], [1 , 4 , 5]
+// true
+// [1 , "4" , 4] ,[1 , 4  , 4]
+// false
+// [2 , 5 , 6] ,256
+// Invalid
+// {data: [2 , 5 , 6] } , [2 , 5 , 6]
+// Invalid
 
+// নিচের কোড স্নিপেট টি কপি করো এবং ফাংশন টি কে উপরের রিকোয়ারমেন্ট অনুযায়ী কমপ্লিট করো।
+// function  isSame(arr1 , arr2 ) {
+//           // You have to write your code here
+// }
 
-🚀 Output:
-Function টি একটা boolean value return করবে।  
-যদি দুইটি অ্যারে সেইম হয়  তাহলে ফাংশন return করবে true ।  আর  অন্যথায়  return করবে  false
+// Problem-04: Same Same But Different  
+function isSame(arr1, arr2) {
+  // 🚩Challenge: যদি ইনপুট দুটি Array না হয়
+  
+  if (!Array.isArray(arr1) || !Array.isArray(arr2)) {
+    return "invalid";
+  }
 
-Note: তোমাকে অবশ্যই output টা রিটার্ন করতে হবে।  console.log করলে কোন মার্ক পাবেনা
+  // 🚩 প্রথমে length চেক করো
+  if (arr1.length !== arr2.length) {
+    return false;
+  }
 
+  // 🚩 প্রতিটি index এর value same কিনা চেক করো
+  for (let i = 0; i < arr1.length; i++) {
+    if (arr1[i] !== arr2[i]) {
+      return false;
+    }
+  }
 
-🚩Challenge:  
-যদি ইনপুট দুটি Array না হয়, তাহলে ফাংশন return করবে:"Invalid"
-
-
-
-SAMPLE INPUT
-SAMPLE OUTPUT (boolean/string) 
-[1, 2, 3] , [1 , 2 , 3]
-true
-[34 , 5 ,7 ,9 ], [ 34 , 5 , 7 ]
-false
-[1, undefined , 3] , [1,null ,3]
-false
-[1 , 4 , 5], [1 , 4 , 5]
-true
-[1 , "4" , 4] ,[1 , 4  , 4]
-false
-[2 , 5 , 6] ,256
-Invalid
-{data: [2 , 5 , 6] } , [2 , 5 , 6]
-Invalid
-
-
-নিচের কোড স্নিপেট টি কপি করো এবং ফাংশন টি কে উপরের রিকোয়ারমেন্ট অনুযায়ী কমপ্লিট করো।  
-function  isSame(arr1 , arr2 ) {
-          // You have to write your code here
+  // সবগুলো value same হলে
+  return true;
 }
 
-
-
-
-
-
-function  isSame(arr1 , arr2 ) {
-          // You have to write your code here
-}
-
+       console.log(isSame([1,2,3],[1,2,3]))// output: true checked.
+        console.log(isSame([34,5,7,9],[34,5,7])) //output: false 
+          console.log(isSame([1,undefined,3],[1,null ,3])) // output false
+        console.log(isSame([1,4,5],[1,4,5]))// output true 
+        console.log(isSame([1,"4" , 4],[1, 4, 4])) 
+        // output : false
+        console.log(isSame([2,5,6],256)) 
+        // output: invalid
+        console.log(isSame({data:[2,5,6]}, [2, 5, 6]))
+        // output: invalid
