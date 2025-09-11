@@ -47,4 +47,4 @@ function totalFine(fare) {
      return  fare;
   }
 }
-console.log(totalFine(200))
+console.log(totalFine(60))

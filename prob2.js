@@ -56,7 +56,7 @@ function  onlyCharacter(str) {
 }
 // console.log (onlyCharacter ("1234"))
 
-   console.log(onlyCharacter(true))
+   console.log(onlyCharacter( ["hack", "me"]))
 
 // function onlyCharacter(str) {
 //     if (typeof str !== "string") return "Invalid";

@@ -66,14 +66,18 @@
          } else if  (teamCard2 < teamCard1) {
             return team2.name;
           } else {
-            return "tie"
+            return "Tie"
          }
     }
 
 //    const Germany= { name: "Germany", foul: 12, cardY: 0, cardR: 0 }
 //    const France = { name: "France", foul: 7, cardY: 4, cardR: 1 }
 
-//     console.log(bestTeam( Germany, France))
+
+   const Japan= { name: "Japan", foul: 10, cardY: 0, cardR: 0 }
+   const Korea = { name: "Korea", foul: 5, cardY: 2, cardR: 3 }
+
+    console.log(bestTeam( Japan, Korea))
 
 
 //      function  bestTeam(player1, player2) {
