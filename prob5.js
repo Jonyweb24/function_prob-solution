@@ -80,7 +80,7 @@ function resultReport(marks) {
 // console.log(resultReport([98, 87, 67, 91, 92, 33, 87]))
 // console.log(resultReport([99, 87, 67, 12, 87]))
 //  output fail { finalScore: 70, pass: 4, fail: 1 }
-console.log(resultReport([99])) 
+// console.log(resultReport([99])) 
 // output { finalScore: 99, pass: 1, fail: 0 }
-// console.log(resultReport(100))  
+console.log(resultReport(100))  
 // output invalid

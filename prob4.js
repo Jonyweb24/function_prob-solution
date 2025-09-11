@@ -64,13 +64,13 @@ function isSame(arr1, arr2) {
   return true;
 }
 
-       console.log(isSame([1,2,3],[1,2,3]))// output: true checked.
+      //  console.log(isSame([1,2,3],[1,2,3]))// output: true checked.
         console.log(isSame([34,5,7,9],[34,5,7])) //output: false 
-          console.log(isSame([1,undefined,3],[1,null ,3])) // output false
-        console.log(isSame([1,4,5],[1,4,5]))// output true 
-        console.log(isSame([1,"4" , 4],[1, 4, 4])) 
-        // output : false
-        console.log(isSame([2,5,6],256)) 
+        //   console.log(isSame([1,undefined,3],[1,null ,3])) // output false
+        // console.log(isSame([1,4,5],[1,4,5]))// output true 
+        // console.log(isSame([1,"4" , 4],[1, 4, 4])) 
+        // // output : false
+        // console.log(isSame([2,5,6],256)) 
         // output: invalid
-        console.log(isSame({data:[2,5,6]}, [2, 5, 6]))
+        // console.log(isSame({data:[2,5,6]}, [2, 5, 6]))
         // output: invalid
